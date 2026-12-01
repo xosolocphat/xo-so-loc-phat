@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:45:57+07:00",
+  "updated_at": "2026-12-01T23:09:14+07:00",
   "claim_period_days": 60,
   "mega": {
     "id": "01595",
@@ -598,17 +598,17 @@
     }
   ],
   "power": {
-    "id": "01430",
-    "date": "2026-11-28",
+    "id": "01431",
+    "date": "2026-12-01",
     "balls": [
-      4,
-      27,
-      37,
-      39,
-      42,
-      49
+      13,
+      16,
+      38,
+      40,
+      49,
+      52
     ],
-    "bonus": 23,
+    "bonus": 30,
     "source": "github-vietlott-data",
     "source_detail": "xoso.com.vn",
     "jackpot": 54689862000,
@@ -616,12 +616,36 @@
     "counts": {
       "jackpot": 0,
       "jackpot2": 0,
-      "first": 9,
-      "second": 794,
-      "third": 17415
+      "first": 0,
+      "second": 0,
+      "third": 0
     }
   },
   "power_history": [
+    {
+      "id": "01431",
+      "date": "2026-12-01",
+      "balls": [
+        13,
+        16,
+        38,
+        40,
+        49,
+        52
+      ],
+      "bonus": 30,
+      "source": "github-vietlott-data",
+      "source_detail": "xoso.com.vn",
+      "jackpot": 54689862000,
+      "jackpot2": 3318776000,
+      "counts": {
+        "jackpot": 0,
+        "jackpot2": 0,
+        "first": 0,
+        "second": 0,
+        "third": 0
+      }
+    },
     {
       "id": "01430",
       "date": "2026-11-28",
@@ -1220,30 +1244,6 @@
         "first": 24,
         "second": 1448,
         "third": 33185
-      }
-    },
-    {
-      "id": "01405",
-      "date": "2026-10-01",
-      "balls": [
-        4,
-        5,
-        13,
-        34,
-        52,
-        55
-      ],
-      "bonus": 15,
-      "source": "github-vietlott-data",
-      "source_detail": "xoso.com.vn",
-      "jackpot": 106521287250,
-      "jackpot2": 1869544050,
-      "counts": {
-        "jackpot": 0,
-        "jackpot2": 2,
-        "first": 13,
-        "second": 1075,
-        "third": 24686
       }
     }
   ]
