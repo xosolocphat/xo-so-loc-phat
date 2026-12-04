@@ -1,29 +1,51 @@
 {
-  "updated_at": "2026-12-04T14:17:29+07:00",
+  "updated_at": "2026-12-05T00:32:01+07:00",
   "claim_period_days": 60,
   "mega": {
-    "id": "01596",
-    "date": "2026-12-02",
+    "id": "01597",
+    "date": "2026-12-04",
     "balls": [
-      4,
-      15,
-      29,
-      36,
-      39,
+      13,
+      23,
+      30,
+      32,
+      33,
       40
     ],
     "bonus": null,
     "source": "github-vietlott-data",
     "source_detail": "xoso.com.vn",
-    "jackpot": 28624521500,
+    "jackpot": 31440357500,
     "counts": {
       "jackpot": 0,
-      "first": 20,
-      "second": 1455,
-      "third": 23309
+      "first": 29,
+      "second": 1246,
+      "third": 21096
     }
   },
   "mega_history": [
+    {
+      "id": "01597",
+      "date": "2026-12-04",
+      "balls": [
+        13,
+        23,
+        30,
+        32,
+        33,
+        40
+      ],
+      "bonus": null,
+      "source": "github-vietlott-data",
+      "source_detail": "xoso.com.vn",
+      "jackpot": 31440357500,
+      "counts": {
+        "jackpot": 0,
+        "first": 29,
+        "second": 1246,
+        "third": 21096
+      }
+    },
     {
       "id": "01596",
       "date": "2026-12-02",
