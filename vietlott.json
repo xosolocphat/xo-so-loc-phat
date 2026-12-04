@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:49:01+07:00",
+  "updated_at": "2026-12-04T08:08:09+07:00",
   "claim_period_days": 60,
   "mega": {
     "id": "01596",
@@ -573,55 +573,57 @@
         "second": 1063,
         "third": 19569
       }
-    },
-    {
-      "id": "01571",
-      "date": "2026-10-04",
-      "balls": [
-        15,
-        20,
-        29,
-        37,
-        40,
-        45
-      ],
-      "bonus": null,
-      "source": "github-vietlott-data",
-      "source_detail": "xoso.com.vn",
-      "jackpot": 199576277000,
-      "counts": {
-        "jackpot": 1,
-        "first": 153,
-        "second": 6971,
-        "third": 108604
-      }
     }
   ],
   "power": {
-    "id": "01431",
-    "date": "2026-12-01",
+    "id": "01432",
+    "date": "2026-12-03",
     "balls": [
-      13,
-      16,
-      38,
-      40,
-      49,
-      52
+      2,
+      8,
+      9,
+      11,
+      28,
+      37
     ],
-    "bonus": 30,
+    "bonus": 19,
     "source": "github-vietlott-data",
     "source_detail": "xoso.com.vn",
-    "jackpot": 54689862000,
-    "jackpot2": 3318776000,
+    "jackpot": 60207450600,
+    "jackpot2": 3931841400,
     "counts": {
       "jackpot": 0,
-      "jackpot2": 0,
-      "first": 0,
-      "second": 0,
-      "third": 0
+      "jackpot2": 1,
+      "first": 29,
+      "second": 1476,
+      "third": 26009
     }
   },
   "power_history": [
+    {
+      "id": "01432",
+      "date": "2026-12-03",
+      "balls": [
+        2,
+        8,
+        9,
+        11,
+        28,
+        37
+      ],
+      "bonus": 19,
+      "source": "github-vietlott-data",
+      "source_detail": "xoso.com.vn",
+      "jackpot": 60207450600,
+      "jackpot2": 3931841400,
+      "counts": {
+        "jackpot": 0,
+        "jackpot2": 1,
+        "first": 29,
+        "second": 1476,
+        "third": 26009
+      }
+    },
     {
       "id": "01431",
       "date": "2026-12-01",
@@ -636,14 +638,14 @@
       "bonus": 30,
       "source": "github-vietlott-data",
       "source_detail": "xoso.com.vn",
-      "jackpot": 54689862000,
-      "jackpot2": 3318776000,
+      "jackpot": 58330702200,
+      "jackpot2": 3723313800,
       "counts": {
         "jackpot": 0,
         "jackpot2": 0,
-        "first": 0,
-        "second": 0,
-        "third": 0
+        "first": 9,
+        "second": 752,
+        "third": 17619
       }
     },
     {
