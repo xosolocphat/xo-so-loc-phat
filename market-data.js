@@ -1,40 +1,40 @@
 window.MARKET_DATA = {
-  "updated_at": "04/12/2026 08:08",
+  "updated_at": "04/12/2026 14:17",
   "gold": {
     "source": "WebGia SJC",
     "source_url": "https://webgia.com/gia-vang/sjc/",
-    "source_time": "04/12/2026 08:05",
+    "source_time": "04/12/2026 14:15",
     "unit": "triệu đồng/lượng",
     "sjc": {
-      "buy": 132.0,
-      "sell": 136.0
+      "buy": 131.5,
+      "sell": 135.5
     },
     "ring_9999": {
-      "buy": 131.8,
-      "sell": 135.8
+      "buy": 131.3,
+      "sell": 135.3
     },
     "jewelry_24k": {
-      "buy": 129.3,
-      "sell": 134.8
+      "buy": 128.8,
+      "sell": 134.3
     }
   },
   "usd": {
     "source": "Vietcombank",
     "source_url": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx",
-    "source_time": "04/12/2026 08:08",
+    "source_time": "04/12/2026 14:17",
     "unit": "VND/USD",
-    "buy": 26090,
-    "transfer": 26120,
-    "sell": 26500
+    "buy": 25940,
+    "transfer": 25970,
+    "sell": 26350
   },
   "fuel": {
     "source": "VietnamBiz",
     "source_url": "https://vietnambiz.vn/gia-xang-dau.html",
-    "source_time": "04/12/2026 08:08",
+    "source_time": "04/12/2026 14:17",
     "unit": "VND/lít",
-    "e10_ron95_iii": 19050.0,
-    "e5_ron92_ii": 18390.0,
-    "do_005s_ii": 24960.0
+    "e10_ron95_iii": 18580.0,
+    "e5_ron92_ii": 17840.0,
+    "do_005s_ii": 24780.0
   },
   "status": {
     "gold": true,
