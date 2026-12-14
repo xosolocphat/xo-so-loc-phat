@@ -1,9 +1,9 @@
 {
-  "updated_at": "13/12/2026 20:31",
+  "updated_at": "14/12/2026 07:18",
   "gold": {
     "source": "WebGia SJC",
     "source_url": "https://webgia.com/gia-vang/sjc/",
-    "source_time": "13/12/2026 20:30",
+    "source_time": "14/12/2026 07:15",
     "unit": "triệu đồng/lượng",
     "sjc": {
       "buy": 132.0,
@@ -21,7 +21,7 @@
   "usd": {
     "source": "Vietcombank",
     "source_url": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx",
-    "source_time": "13/12/2026 20:31",
+    "source_time": "14/12/2026 07:18",
     "unit": "VND/USD",
     "buy": 25840,
     "transfer": 25870,
@@ -30,7 +30,7 @@
   "fuel": {
     "source": "VietnamBiz",
     "source_url": "https://vietnambiz.vn/gia-xang-dau.html",
-    "source_time": "13/12/2026 20:31",
+    "source_time": "14/12/2026 07:18",
     "unit": "VND/lít",
     "e10_ron95_iii": 18730.0,
     "e5_ron92_ii": 17920.0,
