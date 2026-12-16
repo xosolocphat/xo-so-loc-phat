@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:34:53+07:00",
+  "updated_at": "2026-12-16T10:59:23+07:00",
   "claim_period_days": 60,
   "mega": {
     "id": "01601",
@@ -572,28 +572,6 @@
         "first": 27,
         "second": 1370,
         "third": 25159
-      }
-    },
-    {
-      "id": "01576",
-      "date": "2026-10-16",
-      "balls": [
-        9,
-        20,
-        26,
-        35,
-        36,
-        38
-      ],
-      "bonus": null,
-      "source": "github-vietlott-data",
-      "source_detail": "xoso.com.vn",
-      "jackpot": 22839868000,
-      "counts": {
-        "jackpot": 0,
-        "first": 20,
-        "second": 1690,
-        "third": 28075
       }
     }
   ],
