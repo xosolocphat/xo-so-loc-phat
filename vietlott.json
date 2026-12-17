@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:56:23+07:00",
+  "updated_at": "2026-12-17T22:28:43+07:00",
   "claim_period_days": 60,
   "mega": {
     "id": "01602",
@@ -598,30 +598,54 @@
     }
   ],
   "power": {
-    "id": "01437",
-    "date": "2026-12-15",
+    "id": "01438",
+    "date": "2026-12-17",
     "balls": [
-      4,
-      7,
-      12,
-      20,
-      34,
-      40
+      14,
+      23,
+      39,
+      44,
+      53,
+      55
     ],
-    "bonus": 39,
+    "bonus": 24,
     "source": "github-vietlott-data",
     "source_detail": "xoso.com.vn",
-    "jackpot": 76180778850,
-    "jackpot2": 4426921150,
+    "jackpot": 80135882850,
+    "jackpot2": 4866377150,
     "counts": {
       "jackpot": 0,
       "jackpot2": 0,
-      "first": 29,
-      "second": 1625,
-      "third": 29721
+      "first": 10,
+      "second": 1114,
+      "third": 23033
     }
   },
   "power_history": [
+    {
+      "id": "01438",
+      "date": "2026-12-17",
+      "balls": [
+        14,
+        23,
+        39,
+        44,
+        53,
+        55
+      ],
+      "bonus": 24,
+      "source": "github-vietlott-data",
+      "source_detail": "xoso.com.vn",
+      "jackpot": 80135882850,
+      "jackpot2": 4866377150,
+      "counts": {
+        "jackpot": 0,
+        "jackpot2": 0,
+        "first": 10,
+        "second": 1114,
+        "third": 23033
+      }
+    },
     {
       "id": "01437",
       "date": "2026-12-15",
