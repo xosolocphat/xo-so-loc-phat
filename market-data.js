@@ -1,9 +1,9 @@
 window.MARKET_DATA = {
-  "updated_at": "26/12/2026 22:24",
+  "updated_at": "27/12/2026 12:49",
   "gold": {
     "source": "WebGia SJC",
     "source_url": "https://webgia.com/gia-vang/sjc/",
-    "source_time": "26/12/2026 22:20",
+    "source_time": "27/12/2026 12:45",
     "unit": "triệu đồng/lượng",
     "sjc": {
       "buy": 131.5,
@@ -21,7 +21,7 @@ window.MARKET_DATA = {
   "usd": {
     "source": "Vietcombank",
     "source_url": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx",
-    "source_time": "26/12/2026 22:24",
+    "source_time": "27/12/2026 12:49",
     "unit": "VND/USD",
     "buy": 25690,
     "transfer": 25720,
@@ -30,7 +30,7 @@ window.MARKET_DATA = {
   "fuel": {
     "source": "VietnamBiz",
     "source_url": "https://vietnambiz.vn/gia-xang-dau.html",
-    "source_time": "26/12/2026 22:24",
+    "source_time": "27/12/2026 12:49",
     "unit": "VND/lít",
     "e10_ron95_iii": 18040.0,
     "e5_ron92_ii": 17340.0,
